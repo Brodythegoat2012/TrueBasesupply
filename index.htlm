@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reseller Hub</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#111;
+  color:white;
+}
+
+header{
+  background:black;
+  padding:20px;
+  text-align:center;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.hero{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:50px;
+}
+
+.hero p{
+  font-size:18px;
+  opacity:0.8;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  padding:40px;
+}
+
+.card{
+  background:#1c1c1c;
+  padding:20px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.card:hover{
+  transform:scale(1.05);
+  transition:0.2s;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:black;
+  margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+Reseller Hub
+</header>
+
+<section class="hero">
+<h1>Premium Products for Resellers</h1>
+<p>Shoes • Hoodies • Shirts • Pants • AirPods • AirPods Max • Fragrances</p>
+</section>
+
+<section class="products">
+
+<div class="card">Shoes</div>
+<div class="card">Hoodies</div>
+<div class="card">Shirts</div>
+<div class="card">Pants</div>
+<div class="card">AirPods</div>
+<div class="card">AirPods Max</div>
+<div class="card">Fragrances</div>
+
+</section>
+
+<footer>
+© 2026 Reseller Hub
+</footer>
+
+</body>
+</html>
